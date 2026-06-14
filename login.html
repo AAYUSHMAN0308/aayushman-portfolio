@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+
+<meta charset="UTF-8">
+
+<meta name="viewport"
+content="width=device-width, initial-scale=1.0">
+
+<title>Modern Login</title>
+
+<link rel="preconnect"
+href="https://fonts.googleapis.com">
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap"
+rel="stylesheet">
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+
+height:100vh;
+
+display:flex;
+
+justify-content:center;
+
+align-items:center;
+
+background:
+linear-gradient(
+135deg,
+#020617,
+#0f172a,
+#1e293b
+);
+
+overflow:hidden;
+}
+
+.login-box{
+
+width:380px;
+
+padding:40px;
+
+border-radius:30px;
+
+background:
+rgba(255,255,255,0.05);
+
+backdrop-filter:blur(15px);
+
+border:
+1px solid rgba(255,255,255,0.1);
+
+box-shadow:
+0 0 40px rgba(56,189,248,0.2);
+
+text-align:center;
+
+animation:float 4s ease-in-out infinite;
+}
+
+@keyframes float{
+
+0%,100%{
+transform:translateY(0);
+}
+
+50%{
+transform:translateY(-10px);
+}
+}
+
+.login-box h1{
+
+color:#38bdf8;
+
+margin-bottom:30px;
+
+font-size:40px;
+}
+
+.input-box{
+
+margin-bottom:25px;
+}
+
+.input-box input{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+outline:none;
+
+border-radius:15px;
+
+background:
+rgba(255,255,255,0.08);
+
+color:white;
+
+font-size:16px;
+}
+
+.input-box input::placeholder{
+
+color:#cbd5e1;
+}
+
+button{
+
+width:100%;
+
+padding:16px;
+
+border:none;
+
+border-radius:15px;
+
+background:#38bdf8;
+
+color:#020617;
+
+font-size:18px;
+
+font-weight:bold;
+
+cursor:pointer;
+
+transition:0.3s;
+}
+
+button:hover{
+
+transform:scale(1.05);
+
+box-shadow:
+0 0 25px #38bdf8;
+}
+
+.extra{
+
+margin-top:20px;
+
+color:#cbd5e1;
+
+font-size:14px;
+}
+
+.extra a{
+
+color:#38bdf8;
+
+text-decoration:none;
+}
+
+</style>
+
+</head>
+
+<body>
+
+<div class="login-box">
+
+<h1>Login</h1>
+
+<div class="input-box">
+
+<input type="email"
+placeholder="Enter Email">
+
+</div>
+
+<div class="input-box">
+
+<input type="password"
+placeholder="Enter Password">
+
+</div>
+
+<button>
+Login 🚀
+</button>
+
+<p class="extra">
+
+Don't have an account?
+
+<a href="#">
+Sign Up
+</a>
+
+</p>
+
+</div>
+
+</body>
+
+</html>
